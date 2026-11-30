@@ -1550,15 +1550,10 @@
     "axWdeBK",
     "aLLRVy6",
     "aNLrXow",
-    "aO2KOW3"
+    "aO2KOW3",
+    "adv0MbM"
   ],
   "history": [
-    {
-      "id": "aZZArZX",
-      "title": "We don't really miss the past, we just miss this feeling.",
-      "platform": "facebook",
-      "posted_at": "2026-08-19T16:23:06.786945"
-    },
     {
       "id": "aQzwXOW",
       "title": "Looks like Mad Max",
@@ -4552,6 +4547,12 @@
       "title": "Guy knows",
       "platform": "facebook",
       "posted_at": "2026-11-29T22:25:19.754783"
+    },
+    {
+      "id": "adv0MbM",
+      "title": "I'm looking at you",
+      "platform": "facebook",
+      "posted_at": "2026-11-30T05:28:06.535195"
     }
   ]
 }
