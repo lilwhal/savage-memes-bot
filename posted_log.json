@@ -1563,15 +1563,10 @@
     "aGLYWGw",
     "aj7YbMp",
     "aBZR7LD",
-    "amWNDV2"
+    "amWNDV2",
+    "aQgPwje"
   ],
   "history": [
-    {
-      "id": "aPANxyK",
-      "title": "Stop it...get some help.",
-      "platform": "facebook",
-      "posted_at": "2026-08-20T18:28:13.270332"
-    },
     {
       "id": "an7pO75",
       "title": "Wamen",
@@ -4565,6 +4560,12 @@
       "title": "Cross walk sign",
       "platform": "facebook",
       "posted_at": "2026-12-06T18:27:01.162760"
+    },
+    {
+      "id": "aQgPwje",
+      "title": "False report.",
+      "platform": "facebook",
+      "posted_at": "2026-12-07T01:40:56.239914"
     }
   ]
 }
