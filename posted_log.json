@@ -1570,15 +1570,10 @@
     "aZnPqNW",
     "aD700Zd",
     "a6DwwZq",
-    "arWpp4d"
+    "arWpp4d",
+    "ae4N0Gb"
   ],
   "history": [
-    {
-      "id": "a7o48yL",
-      "title": "An actual Car might be cheaper",
-      "platform": "facebook",
-      "posted_at": "2026-08-21T08:31:24.648868"
-    },
     {
       "id": "apRy32p",
       "title": "English is hard",
@@ -4572,6 +4567,12 @@
       "title": "I would love to do it in the summer.",
       "platform": "facebook",
       "posted_at": "2026-12-10T04:58:01.930858"
+    },
+    {
+      "id": "ae4N0Gb",
+      "title": "The bro",
+      "platform": "facebook",
+      "posted_at": "2026-12-10T21:43:25.843813"
     }
   ]
 }
