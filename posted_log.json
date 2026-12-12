@@ -1572,15 +1572,10 @@
     "a6DwwZq",
     "arWpp4d",
     "ae4N0Gb",
-    "aVgOWnv"
+    "aVgOWnv",
+    "aqRm2nM"
   ],
   "history": [
-    {
-      "id": "aqy3X9Z",
-      "title": "\u201cOw!\u201d",
-      "platform": "facebook",
-      "posted_at": "2026-08-21T12:31:38.098078"
-    },
     {
       "id": "a349Gbv",
       "title": "Japan hospital still using 60 years old German monorail system.",
@@ -4574,6 +4569,12 @@
       "title": "Who thought this was a good idea?",
       "platform": "facebook",
       "posted_at": "2026-12-11T11:18:11.505565"
+    },
+    {
+      "id": "aqRm2nM",
+      "title": "You park like a duck",
+      "platform": "facebook",
+      "posted_at": "2026-12-12T04:54:36.442453"
     }
   ]
 }
