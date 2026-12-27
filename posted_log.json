@@ -1622,15 +1622,10 @@
     "aqRmYDY",
     "a9zdXoW",
     "az5bZnx",
-    "abe5QQr"
+    "abe5QQr",
+    "aVgO2AO"
   ],
   "history": [
-    {
-      "id": "a5QmjrO",
-      "title": "The early bird gets the worm",
-      "platform": "facebook",
-      "posted_at": "2026-08-25T16:27:57.266382"
-    },
     {
       "id": "a87P2qd",
       "title": "Ah oh",
@@ -4624,6 +4619,12 @@
       "title": "Fact check: correct",
       "platform": "facebook",
       "posted_at": "2026-12-27T08:01:34.828508"
+    },
+    {
+      "id": "aVgO2AO",
+      "title": "The Difference",
+      "platform": "facebook",
+      "posted_at": "2026-12-27T15:13:33.274283"
     }
   ]
 }
