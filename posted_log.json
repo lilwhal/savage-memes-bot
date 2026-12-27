@@ -1621,15 +1621,10 @@
     "a5Vdq6O",
     "aqRmYDY",
     "a9zdXoW",
-    "az5bZnx"
+    "az5bZnx",
+    "abe5QQr"
   ],
   "history": [
-    {
-      "id": "aoyr81n",
-      "title": "You are not a garage",
-      "platform": "facebook",
-      "posted_at": "2026-08-25T14:37:48.707423"
-    },
     {
       "id": "a5QmjrO",
       "title": "The early bird gets the worm",
@@ -4623,6 +4618,12 @@
       "title": "Being a man",
       "platform": "facebook",
       "posted_at": "2026-12-27T01:08:55.212274"
+    },
+    {
+      "id": "abe5QQr",
+      "title": "Fact check: correct",
+      "platform": "facebook",
+      "posted_at": "2026-12-27T08:01:34.828508"
     }
   ]
 }
